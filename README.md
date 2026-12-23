@@ -1,8 +1,6 @@
-<!-- SDIT Tools · Scope -->
-
 # Scope
 
-**Performance & System Health for macOS** — a tool from the [San Diego Institute of Technology](https://sandiegotech.org).
+**Performance & System Health for macOS**
 
 Scope is a lightweight, native menu-bar utility: a quiet icon with small load bars, a
 compact dashboard of live system metrics, and a storage-first view of where your disk
@@ -10,8 +8,7 @@ actually went. Battery and power draw, CPU and GPU, memory pressure, network
 destinations, and thermal state — without opening Activity Monitor, and without the
 tool that watches your machine becoming the thing that slows it down.
 
-> Part of [**SDIT Tools**](https://sandiegotech.org/tools/) — free, open-source software
-> built for focus, privacy, and performance in the age of AI.
+> A personal project by [Brandon Nelson](https://github.com/localastronaut).
 > **Free · Open Source · MIT Licensed · No accounts, no feed, no algorithm.**
 
 Platforms: **macOS**
@@ -65,4 +62,4 @@ iconutil -c icns Support/Scope.iconset -o Support/Scope.icns
 
 ---
 
-© San Diego Institute of Technology · 501(c)(3) nonprofit · Released under the MIT License.
+© 2026 Brandon Nelson · Released under the [MIT License](LICENSE).
