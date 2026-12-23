@@ -6,6 +6,13 @@ struct DiskoApp: App {
     @StateObject private var monitor = SystemMonitor()
 
     init() {
+        // `Disko --privacy-scan` prints the scan to the terminal and quits,
+        // for checking the scanner without opening the window.
+        if CommandLine.arguments.contains("--privacy-scan") {
+            PrivacyScanner.printReport()
+            exit(0)
+        }
+
         NSApplication.shared.setActivationPolicy(.accessory)
     }
 

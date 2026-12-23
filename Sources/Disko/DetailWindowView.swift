@@ -4,6 +4,7 @@ import SwiftUI
 struct DetailWindowView: View {
     @ObservedObject var monitor: SystemMonitor
     @StateObject private var gitHubSync = GitHubSyncMonitor()
+    @StateObject private var privacy = PrivacyMonitor()
     @StateObject private var speedTest = SpeedTestModel()
     @State private var section: DetailSection = .apps
 
@@ -89,6 +90,8 @@ struct DetailWindowView: View {
             network
         case .health:
             health
+        case .privacy:
+            PrivacyScanView(monitor: privacy)
         case .github:
             GitHubSyncView(monitor: gitHubSync)
         }
@@ -717,6 +720,7 @@ private enum DetailSection: String, CaseIterable, Identifiable {
     case apps = "Apps"
     case network = "Network"
     case health = "Health"
+    case privacy = "Privacy"
     case github = "GitHub"
 
     var id: String { rawValue }
@@ -729,6 +733,7 @@ private enum DetailSection: String, CaseIterable, Identifiable {
         case .apps:     return "app.connected.to.app.below.fill"
         case .network:  return "arrow.up.arrow.down"
         case .health:   return "gauge.with.dots.needle.67percent"
+        case .privacy:  return "lock.shield"
         case .github:   return "arrow.triangle.2.circlepath"
         }
     }

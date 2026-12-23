@@ -63,6 +63,11 @@ iconutil -c icns Support/Disko.iconset -o Support/Disko.icns
   state, power mode, GPU, and system status.
 - GitHub Sync tab can read optional `.repo-sync` manifests in a local GitHub folder,
   show clean/changed/ahead/behind status, and fetch or sync tracked work repos.
+- Privacy tab runs an on-demand, read-only scan: which apps hold sensitive macOS
+  permissions, what is set to run in the background, and how much the AI coding tools
+  (Claude Code, Codex) are allowed to do without asking. Reading app permissions needs
+  Full Disk Access; nothing the scan finds leaves the Mac. `Disko --privacy-scan` prints
+  the same report in a terminal.
 - Deep scans are throttled so storage and network discovery do not run every second.
 - Public macOS APIs only, so GPU usage is shown as GPU identity/status rather than
   private per-GPU utilization.
