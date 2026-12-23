@@ -2,7 +2,7 @@ import AppKit
 import SwiftUI
 
 @main
-struct ScopeApp: App {
+struct DiskoApp: App {
     @StateObject private var monitor = SystemMonitor()
 
     init() {
@@ -21,7 +21,7 @@ struct ScopeApp: App {
         }
         .menuBarExtraStyle(.window)
 
-        Window("Scope", id: "details") {
+        Window("Disko", id: "details") {
             DetailWindowView(monitor: monitor)
         }
         .defaultSize(width: 920, height: 680)

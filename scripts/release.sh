@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Build, sign (Developer ID + hardened runtime), notarize, and package Scope as a
+# Build, sign (Developer ID + hardened runtime), notarize, and package Disko as a
 # distributable .dmg. This is for distribution OUTSIDE the Mac App Store.
 #
 # One-time setup (requires a paid Apple Developer Program membership):
@@ -17,9 +17,9 @@ set -euo pipefail
 # Override defaults with env vars: SIGN_IDENTITY, NOTARY_PROFILE.
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-APP_DIR="$ROOT_DIR/Build/Scope.app"
-SIGN_APP_DIR="/tmp/Scope_signing.app"
-DMG_PATH="$ROOT_DIR/Build/Scope.dmg"
+APP_DIR="$ROOT_DIR/Build/Disko.app"
+SIGN_APP_DIR="/tmp/Disko_signing.app"
+DMG_PATH="$ROOT_DIR/Build/Disko.dmg"
 NOTARY_PROFILE="${NOTARY_PROFILE:-ScopeNotary}"
 
 cd "$ROOT_DIR"
@@ -50,7 +50,7 @@ rm -rf "$SIGN_APP_DIR"
 ditto --norsrc --noextattr "$APP_DIR" "$SIGN_APP_DIR"
 
 codesign --force --options runtime --timestamp \
-  --sign "$IDENTITY" "$SIGN_APP_DIR/Contents/MacOS/Scope"
+  --sign "$IDENTITY" "$SIGN_APP_DIR/Contents/MacOS/Disko"
 codesign --force --options runtime --timestamp \
   --sign "$IDENTITY" "$SIGN_APP_DIR"
 
@@ -59,7 +59,7 @@ codesign --verify --strict --verbose=2 "$SIGN_APP_DIR"
 
 # --- Package as a compressed .dmg --------------------------------------------
 rm -f "$DMG_PATH"
-hdiutil create -volname "Scope" -srcfolder "$SIGN_APP_DIR" \
+hdiutil create -volname "Disko" -srcfolder "$SIGN_APP_DIR" \
   -ov -format UDZO "$DMG_PATH"
 
 # --- Notarize and staple -----------------------------------------------------

@@ -1,8 +1,8 @@
-# THE SCOPE BIBLE
+# THE DISKO BIBLE
 
 **What it is.** A native macOS menu-bar utility for performance and system health: a quiet icon with small load bars, a compact dashboard of live metrics, and a storage-first view of where the disk actually went. Battery and power draw, CPU and GPU, memory pressure, network destinations, thermal state — without opening Activity Monitor.
 
-**Where it lives.** Repo `sandiegotech/Scope`. Swift Package Manager, macOS only. Part of **SDIT Tools** — free, open source, MIT, no accounts, no feed, no algorithm.
+**Where it lives.** Repo `localastronaut/Disko`. Swift Package Manager, macOS only. A personal project — free, open source, MIT, no accounts, no feed, no algorithm.
 
 ---
 
@@ -10,19 +10,19 @@
 
 ### I-a. The tool that watches the machine must not become the thing slowing it down
 
-This is the whole reason Scope exists and the test every feature faces. A monitor that costs measurable CPU has defeated itself. Sampling intervals, live charts, and any new probe are judged against this before they are judged against usefulness.
+This is the whole reason Disko exists and the test every feature faces. A monitor that costs measurable CPU has defeated itself. Sampling intervals, live charts, and any new probe are judged against this before they are judged against usefulness.
 
 ### I-b. The menu bar shows shape, not numbers
 
-The menu bar item is the Scope disk mark with **visual load bars** — deliberately not a changing number. A number in the menu bar demands to be read; a bar can be understood in peripheral vision. Detail belongs in the popover, which is opened on purpose.
+The menu bar item is the Disko disk mark with **visual load bars** — deliberately not a changing number. A number in the menu bar demands to be read; a bar can be understood in peripheral vision. Detail belongs in the popover, which is opened on purpose.
 
 ### I-c. Storage is a first-class view, not a tab
 
 "Where did my disk go" is the question people actually open this kind of tool to answer, so the dashboard treats storage as a primary view rather than an afterthought behind CPU and memory graphs.
 
-### I-d. It was Disko until it wasn't (2026-06)
+### I-d. It is Disko again (2026-12)
 
-The app shipped its early builds as **Disko** and was renamed to **Scope** along with the SDIT Tools naming pass. Old references in issues, screenshots, and build scripts may still say Disko; the product name is Scope and the target is `Scope`.
+The app shipped its early builds as **Disko**, was renamed to **Scope** in June 2026 along with the SDIT Tools naming pass, and went back to **Disko** in December 2026 once it became a personal project. The product name is Disko and the target is `Disko`. A few things still say Scope on purpose: the saved-settings keys (`scope.network.*`, `scope_battery_sessions_v1`), so existing data carries over, and the `ScopeNotary` keychain profile and `Scope Developer ID` certificate name used by the release scripts, which already exist under those names.
 
 ---
 
@@ -31,21 +31,21 @@ The app shipped its early builds as **Disko** and was renamed to **Scope** along
 Run from source in under a minute — there is no Xcode project, it is a Swift package:
 
 ```bash
-swift run Scope
+swift run Disko
 ```
 
 Build a local app bundle:
 
 ```bash
 ./scripts/build-app.sh
-open Build/Scope.app
+open Build/Disko.app
 ```
 
 Regenerate the icon:
 
 ```bash
 swift scripts/make-icon.swift
-iconutil -c icns Support/Scope.iconset -o Support/Scope.icns
+iconutil -c icns Support/Disko.iconset -o Support/Disko.icns
 ```
 
 ```

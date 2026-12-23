@@ -12,7 +12,7 @@ struct MenuBarLoadView: View {
                 MiniLoadBar(value: memory, color: .teal)
             }
         }
-        .help("Scope CPU and memory")
+        .help("Disko CPU and memory")
     }
 }
 

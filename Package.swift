@@ -3,16 +3,16 @@
 import PackageDescription
 
 let package = Package(
-    name: "Scope",
+    name: "Disko",
     platforms: [
         .macOS(.v13)
     ],
     products: [
-        .executable(name: "Scope", targets: ["Scope"])
+        .executable(name: "Disko", targets: ["Disko"])
     ],
     targets: [
         .executableTarget(
-            name: "Scope",
+            name: "Disko",
             linkerSettings: [
                 .linkedFramework("IOKit"),
                 .linkedFramework("Metal")

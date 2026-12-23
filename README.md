@@ -1,8 +1,8 @@
-# Scope
+# Disko
 
 **Performance & System Health for macOS**
 
-Scope is a lightweight, native menu-bar utility: a quiet icon with small load bars, a
+Disko is a lightweight, native menu-bar utility: a quiet icon with small load bars, a
 compact dashboard of live system metrics, and a storage-first view of where your disk
 actually went. Battery and power draw, CPU and GPU, memory pressure, network
 destinations, and thermal state — without opening Activity Monitor, and without the
@@ -15,20 +15,20 @@ Platforms: **macOS**
 
 ## Status
 
-Scope is **currently in testing and not yet distributed through the App Store**. It
+Disko is **currently in testing and not yet distributed through the App Store**. It
 builds and runs today, and test builds go out to early testers as we polish it toward
 release. If you would like to test it, write to
-[brandon@sandiegotech.org](mailto:brandon@sandiegotech.org?subject=Scope%20Testing) and
+[brandon@sandiegotech.org](mailto:brandon@sandiegotech.org?subject=Disko%20Testing) and
 we'll get you set up. Blunt feedback and bug reports are the most useful contribution
 at this stage. You can also build and run it from source in under a minute — see below.
 
 ## Run it
 
 ```sh
-swift run Scope
+swift run Disko
 ```
 
-The app appears in the macOS menu bar as a quiet Scope icon with small load bars and
+The app appears in the macOS menu bar as a quiet Disko icon with small load bars and
 opens a compact dashboard for live system metrics.
 
 ## Use it as a base
@@ -43,19 +43,19 @@ MIT licensed, so you can build your own app on top of it.
 
 ```sh
 ./scripts/build-app.sh
-open Build/Scope.app
+open Build/Disko.app
 ```
 
 ## Icon
 
 ```sh
 swift scripts/make-icon.swift
-iconutil -c icns Support/Scope.iconset -o Support/Scope.icns
+iconutil -c icns Support/Disko.iconset -o Support/Disko.icns
 ```
 
 ## What it shows
 
-- Menu bar item uses the Scope disk mark with visual load bars, not changing numbers.
+- Menu bar item uses the Disko disk mark with visual load bars, not changing numbers.
 - Popover dashboard highlights battery/power state, top estimated app pull, CPU/GPU
   separation, memory, network, and storage.
 - Detail window includes power, storage cleanup candidates, power-impact apps,

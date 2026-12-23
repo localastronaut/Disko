@@ -38,7 +38,7 @@ struct DetailWindowView: View {
                 .frame(width: 34, height: 34)
 
             VStack(alignment: .leading, spacing: 1) {
-                Text("Scope")
+                Text("Disko")
                     .font(.system(size: 17, weight: .semibold, design: .rounded))
                 Text(monitor.isScanningDetails ? "Scanning storage, apps, and network..." : monitor.snapshot.updatedText)
                     .font(.caption)
