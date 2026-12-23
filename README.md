@@ -13,7 +13,7 @@ tool that watches your machine becoming the thing that slows it down.
 
 Platforms: **macOS**
 
-## Status — in testing
+## Status
 
 Scope is **currently in testing and not yet distributed through the App Store**. It
 builds and runs today, and test builds go out to early testers as we polish it toward
@@ -22,7 +22,7 @@ release. If you would like to test it, write to
 we'll get you set up. Blunt feedback and bug reports are the most useful contribution
 at this stage. You can also build and run it from source in under a minute — see below.
 
-## Run
+## Run it
 
 ```sh
 swift run Scope
@@ -30,6 +30,14 @@ swift run Scope
 
 The app appears in the macOS menu bar as a quiet Scope icon with small load bars and
 opens a compact dashboard for live system metrics.
+
+## Use it as a base
+
+MIT licensed, so you can build your own app on top of it.
+
+1. Fork this repo, or download it as a ZIP from the green Code button.
+2. Rename the app to your own.
+3. Open the folder with an AI coding tool and tell it what you want to change.
 
 ## Build a Local App Bundle
 
@@ -60,6 +68,6 @@ iconutil -c icns Support/Scope.iconset -o Support/Scope.icns
   private per-GPU utilization.
 - No background services, accounts, onboarding, or heavy setup.
 
----
+## License
 
-© 2026 Brandon Nelson · Released under the [MIT License](LICENSE).
+[MIT](LICENSE). © 2026 Brandon Nelson.
